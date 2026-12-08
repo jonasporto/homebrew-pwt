@@ -1,8 +1,8 @@
 class Pwt < Formula
   desc "Power Worktrees - Git worktree manager for multiple projects"
   homepage "https://github.com/jonasporto/pwt"
-  url "https://github.com/jonasporto/pwt/archive/refs/tags/v0.3.0.tar.gz"
-  sha256 "e67f78b8e3336682b3bc72cc1ae7e2f839bccaf2b5fe194468a24760d7f25b7e"
+  url "https://github.com/jonasporto/pwt/archive/refs/tags/v0.4.0.tar.gz"
+  sha256 "d1ee12466d243e3880cc5b31d4e3d7439804fd83dce578bb0623a7264a30c143"
   license "MIT"
 
   depends_on "jq"
